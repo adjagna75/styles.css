@@ -1,0 +1,46 @@
+nav {
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color:royalblue ;
+    text-align:justify;
+    font-style: italic;
+    color: antiquewhite;
+    
+    
+
+}
+
+menu ul li{
+word-spacing:100px,100,100,100;
+background-color: rgb(255, 0, 179);
+text-align: center;
+font-family: 'Courier New', Courier, monospace;
+font-size: xx-large;
+margin:800;
+font-display:50;
+display: inline-block;
+text-align: inline-bloc;
+align-content: center;
+font-weight: bolder;
+font-style: italic;
+}
+button {
+    border-radius: 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+    bottom:inline-bloc;
+    font-weight: 300;
+    font-size:bolt;
+    color:red;
+    :hover {
+        background-color: rgb(135, 222, 202);
+
+    }
+
+}
+body{
+    background-color: rgb(43, 226, 43);
+    
+{
+    img{
+        background-color: yellow;
